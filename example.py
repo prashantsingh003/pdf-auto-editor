@@ -173,6 +173,7 @@ if __name__ == "__main__":
 
     if len(sys.argv) > 1:
         pdf_file = sys.argv[1]
+        print(f"Processing PDF: {pdf_file}")
         try:
             example_workflow(pdf_file)
         except Exception as e:

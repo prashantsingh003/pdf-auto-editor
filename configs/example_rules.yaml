@@ -1,30 +1,35 @@
 # Example replacement rules for a Rapido receipt
 
 rules:
+  # # Example 1: Exact text match - replace customer name
+  # - match: exact
+  #   find: "Prashant"
+  #   replace_with: "Rahul"
+  #   page: 0
+
+  # # Example 2: Replace phone number (regex)
+  # - match: regex
+  #   find: '\+91\s?\d{10}'
+  #   replace_with: "+91 9876543210"
+
+  # # Example 3: Replace amount using regex
+  # - match: regex
+  #   find: '₹\s?\d+\.?\d*'
+  #   replace_with: "₹ 250.00"
+
+  # # Example 4: Replace text below a label
+  # - match: below
+  #   find: "Email:"
+  #   replace_with: "newemail@example.com"
+  #   offset_y: 15
+
+  # # Example 5: Case-insensitive partial match
+  # - match: contains
+  #   find: "order"
+  #   replace_with: "Order"
+  #   case_sensitive: false
+
   # Example 1: Exact text match - replace customer name
   - match: exact
-    find: "Prashant"
-    replace_with: "Rahul"
-    page: 0
-
-  # Example 2: Replace phone number (regex)
-  - match: regex
-    find: '\+91\s?\d{10}'
-    replace_with: "+91 9876543210"
-
-  # Example 3: Replace amount using regex
-  - match: regex
-    find: '₹\s?\d+\.?\d*'
-    replace_with: "₹ 250.00"
-
-  # Example 4: Replace text below a label
-  - match: below
-    find: "Email:"
-    replace_with: "newemail@example.com"
-    offset_y: 15
-
-  # Example 5: Case-insensitive partial match
-  - match: contains
-    find: "order"
-    replace_with: "Order"
-    case_sensitive: false
+    find: "Booking History"
+    replace_with: "Booking History 516"
